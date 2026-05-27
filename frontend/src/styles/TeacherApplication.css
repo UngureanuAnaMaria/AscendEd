@@ -1,0 +1,108 @@
+.back-button-user {
+  background: none;
+  border: none;
+  color: #545AE8;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.main-application-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.application-section-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  margin: 0 auto; 
+}
+
+.application-detail-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  width: 100%;
+}
+
+.action-buttons-container {
+  width: 90%;
+  margin: 2rem auto 0;
+  padding: 1.5rem;
+  background: white;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  min-width: 180px;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.download-cv-btn {
+  background: linear-gradient(135deg, #545AE8 0%, #393FD6 100%);
+  color: white;
+}
+
+.download-cv-btn:hover {
+  background: linear-gradient(135deg, #393FD6 0%, #2A30C2 100%);
+}
+
+.make-teacher-btn {
+  background: linear-gradient(135deg, #49BBBD 0%, #3AA8AA 100%);
+  color: white;
+}
+
+.make-teacher-btn:hover {
+  background: linear-gradient(135deg, #3AA8AA 0%, #2E9698 100%);
+}
+
+@media (min-width: 992px) {
+  .application-detail-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .application-section-card {
+    width: 85%;
+    max-width: 1200px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .action-buttons-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .action-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,619 @@
+.grading-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 2rem;
+}
+
+.grading-header {
+    width: 50%;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+}
+
+.grading-header h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #2b0a61;
+    font-weight: 700;
+}
+
+.student-info {
+    overflow: hidden;
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: #fcfcfc;
+    border-radius: 15px;
+}
+
+.student-info h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #2d3748;
+}
+
+.student-info p {
+    font-size: 1rem;
+    color: #4a5568;
+}
+
+.score-card {
+    display: inline-block;
+    padding: 1.8rem 3.2rem;
+    background-color: #EFF4FF;
+    border-radius: 12px;
+    border: 2px solid #D4E3FC;
+    box-shadow: 0 4px 12px rgba(93, 156, 236, 0.15);
+    color: #2D3748;
+    text-align: center;
+    transition: all 0.3s ease;
+    margin-right: 5rem;
+}
+
+.score-card:hover {
+    transform: rotate(360deg);
+    transition: 2s;
+    box-shadow: 0 6px 16px rgba(93, 156, 236, 0.25);
+    background-color: #E3EDFE;
+}
+
+.score-display {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: #5D9CEC;
+    background-color: transparent;
+}
+
+.score-percentage {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #4A5568;
+    letter-spacing: 0.5px;
+}
+
+.questions-list {
+    margin: 2rem 0;
+}
+
+.question-grade {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+.question-grade.text-question {
+    background-color: #fffaf0;
+    border-left: 4px solid orange;
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0.5rem 0;
+}
+
+.question-title-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+}
+
+.question-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.question-points {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #4a5568;
+}
+
+.question-status {
+    margin-left: auto;
+}
+
+.question-header p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    width: 50%;
+    text-align: right;
+}
+
+.no-answer {
+    color: #4a5568;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-right: 2rem
+}
+
+.correct-answer-student {
+    color: #38a169;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.incorrect-answer {
+    color: #e53e3e;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.partial-answer {
+    color: orange;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.answers-review {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.student-answer, .correct-answer {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #39404b;
+}
+
+.student-answer, .correct-answer {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.student-answer.correct {
+    background: linear-gradient(135deg, #f0fff4 0%, #e2ffeb 100%);
+    border: 1px solid #c6f6d5;
+    border-left: 4px solid #48bb78;
+    box-shadow: 0 2px 4px rgba(198, 246, 213, 0.3);
+    position: relative;
+}
+
+.student-answer.correct:hover {
+    background: linear-gradient(135deg, #e2ffeb 0%, #d4ffdd 100%);
+    border-color: #9ae6b4;
+    box-shadow: 0 4px 8px rgba(72, 187, 120, 0.2);
+}
+
+.student-answer.partial {
+    background: linear-gradient(135deg, #fffaf0 0%, #fff5e6 100%);
+    border: 1px solid #feebc8;
+    border-left: 4px solid #ed8936;
+    box-shadow: 0 2px 4px rgba(254, 235, 200, 0.3);
+}
+
+.student-answer.partial:hover {
+    background: linear-gradient(135deg, #fff5e6 0%, #ffe6cc 100%);
+    border-color: #f6ad55;
+    box-shadow: 0 4px 8px rgba(237, 137, 54, 0.2);
+}
+
+.student-answer.incorrect {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffebeb 100%);
+    border: 1px solid #fed7d7;
+    border-left: 4px solid #fc8181;
+    box-shadow: 0 2px 4px rgba(254, 215, 215, 0.3);
+}
+
+.student-answer.incorrect:hover {
+    background: linear-gradient(135deg, #ffebeb 0%, #ffdddd 100%);
+    border-color: #feb2b2;
+    box-shadow: 0 4px 8px rgba(252, 129, 129, 0.2);
+}
+
+.answer-item {
+    margin-bottom: 0.3rem;
+    padding-left: 0.5rem;
+    border-left: 2px solid transparent;
+}
+
+.student-answer:hover::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0) 100%);
+    animation: shine 1.5s infinite;
+}
+
+.correct-answer {
+    background: linear-gradient(135deg, #f0fff4 0%, #e2ffeb 100%);
+    border: 1px solid #c6f6d5;
+    border-left: 4px solid #48bb78;
+    box-shadow: 0 2px 4px rgba(198, 246, 213, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.correct-answer:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(72, 187, 120, 0.2);
+    background: linear-gradient(135deg, #e2ffeb 0%, #d4ffdd 100%);
+    border-color: #9ae6b4;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.text-answer-review {
+    margin-top: 1rem;
+}
+
+.student-text-answer {
+    padding: 1rem;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.text-answer-text {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.text-answer-text.truncated {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-height: 3.6em; /* Aproximativ 2 linii */
+    line-height: 1.2em;
+}
+
+.text-answer-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.text-answer-popup-content {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.text-answer-popup-text {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin-bottom: 1.5rem;
+}
+
+.close-popup-btn {
+    padding: 0.5rem 1rem;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.grading-section {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.points-selector {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.points-selector input {
+    width: 60px;
+    padding: 0.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.comment-section {
+    flex: 1.9;
+}
+
+.comment-edit textarea {
+    width: 95%;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    min-height: 100px;
+    margin-bottom: 0.5rem;
+}
+
+.save-comment-btn {
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.save-comment-btn:hover {
+    background: linear-gradient(135deg, #43A047, #1B5E20);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.comment-display {
+    padding: 1rem;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    min-height: 100px;
+    position: relative;
+}
+
+.edit-comment-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    background: linear-gradient(135deg, #e0e0e0, #bdbdbd);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.edit-comment-btn:hover {
+    background: linear-gradient(135deg, #d0d0d0, #a8a8a8);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.overall-comment {
+    margin: 0 0.5rem 2rem 0;
+}
+
+.overall-comment h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #2b0a61;
+    font-weight: 700;
+}
+
+.overall-comment textarea {
+    width: 95%;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    min-height: 120px;
+    font-family: inherit;
+}
+
+.overall-comment textarea:focus {
+    outline: none;
+    border-color: #3182ce;
+    box-shadow: 0 0 5px rgba(49, 130, 206, 0.5);
+}
+
+.grading-actions {
+    display: flex;
+    gap: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.save-grade-btn {
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #3D77B5, #2b0a61);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.save-grade-btn:hover {
+    background: linear-gradient(135deg, #356aa1, #1f0770);
+    box-shadow: 0 5px 15px rgba(43, 10, 97, 0.2);
+}
+
+.return-to-list-btn {
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #E2E8F0, #CBD5E0);
+    color: #2d3748;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.return-to-list-btn:hover {
+    background: linear-gradient(135deg, #D1D5DB, #A0AEC0);
+    box-shadow: 0 5px 15px rgba(160, 174, 192, 0.2);
+}
+
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top: 4px solid #3182ce;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+.graded-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #e6fffa;
+    color: #38b2ac;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid #81e6d9;
+}
+
+.graded-status-badge svg {
+    font-size: 0.8rem;
+}
+
+.completed-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #ebf8ff;
+    color: #3182ce;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid #90cdf4;
+}
+
+.completed-status-badge svg {
+    font-size: 0.8rem;
+}
+
+
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media screen and (max-width: 768px) {
+    .grading-flex {
+        flex-direction: column;
+    }
+
+    .grading-header {
+        width: 100%;
+    }
+
+    .score-card {
+        margin-right: 0;
+        margin-bottom: 2rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .question-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .question-header {
+        width: 100%;
+    }
+
+    .question-title-flex {
+        width: 100%;
+    }
+
+    .question-header p {
+        width: 100%;
+        text-align: left;
+        margin-left: 1rem;
+    }
+
+    .grading-section {
+        flex-direction: column;
+    }
+
+    .comment-edit textarea {
+    width: 90%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .grading-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .score-card {
+        padding: 1.5rem 2.5rem;
+    }
+
+    .question-grade {
+        padding: 1rem;
+    }
+
+    .student-answer,
+    .correct-answer {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    .question-title,
+    .question-status,
+    .no-answer, .partial-answer,
+    .correct-answer, .incorrect-answer {
+        flex-direction: column;
+        font-size: 1rem;
+    }
+
+    .question-header p {
+        font-size: 1rem;
+    }
+
+    .points-selector input {
+        width: 50px;
+    }
+
+    .save-grade-btn, .return-to-list-btn {
+        padding: 0.5rem 1rem;
+    }
+
+    .overall-comment {
+        width: 90%;
+    }
+
+    .overall-comment h3 {
+        font-size: 1.2rem;
+    }
+
+    .score-card .score-display {
+        font-size: 2rem;
+    }
+    .score-card .score-percentage {
+        font-size: 1rem;
+    }
+    .score-card {
+        padding: 1rem 2rem;
+    }
+}

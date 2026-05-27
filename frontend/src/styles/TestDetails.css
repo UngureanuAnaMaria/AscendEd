@@ -1,0 +1,170 @@
+.points-display-box {
+  margin-top: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  transition: all 0.2s ease;
+  background-color: #f8fafc;
+  position: relative;
+}
+
+.points-display-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.points-value {
+  font-size: 1.1rem;
+  color: #1e40af;
+  background-color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  box-shadow: 0 2px 4px rgba(30, 64, 175, 0.1);
+}
+
+.points-display-box::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #e2e8f0, transparent);
+}
+
+.teacher-comment-box {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #feebc8;
+  position: relative;
+}
+
+.teacher-comment-box::before {
+  content: 'Teacher Comment';
+  position: absolute;
+  top: -10px;
+  left: 16px;
+  background: white;
+  padding: 0 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #dd6b20;
+  font-style: normal;
+}
+
+.teacher-comment-box p {
+  margin: 0;
+  color: #744210;
+  line-height: 1.6;
+}
+
+.overall-feedback-box {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #b2f5ea;
+  position: relative;
+}
+
+.overall-feedback-box::before {
+  content: 'Overall Feedback';
+  position: absolute;
+  top: -10px;
+  left: 16px;
+  background: white;
+  padding: 0 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #38b2ac;
+}
+
+.overall-feedback-box p {
+  margin: 0;
+  color: #22543d;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+
+.description-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.description-popup {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.popup-description-content {
+  margin: 1rem 0;
+  line-height: 1.6;
+}
+
+.close-description-btn {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.text-answer-text {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.text-answer-text.truncated {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 4.8em;
+  line-height: 1.2em;
+}
+
+.see-more-btn {
+  background: none;
+  border: none;
+  color: #3182ce;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.5rem 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.see-more-btn:hover {
+  text-decoration: underline;
+}

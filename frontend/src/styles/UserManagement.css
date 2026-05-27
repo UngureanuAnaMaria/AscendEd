@@ -1,0 +1,47 @@
+
+.application-preview {
+  max-width: 300px;
+}
+
+.preview-content {
+  padding: 0.5rem;
+}
+
+.preview-field {
+  margin-bottom: 0.5rem;
+}
+
+.preview-field p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0.25rem 0;
+}
+
+.view-details-btn {
+  background: none;
+  border: none;
+  color: #545AE8;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+.delete-btnn {
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 80%;
+    padding: 10px;
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: auto;
+}

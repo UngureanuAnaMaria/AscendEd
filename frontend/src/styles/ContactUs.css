@@ -1,0 +1,302 @@
+:root {
+    --primary-color: #3D77B5;
+    --secondary-color: #3f37c9;
+    --accent-color: #4895ef;
+    --text-color: #2b2d42;
+    --light-text: #f8f9fa;
+    --background: #ffffff;
+    --shadow: 0 5px 7px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.contact-page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.contact-main-content {
+    flex: 1;
+    padding-top: 2rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.contact-title {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.contact-sections-wrapper {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.contact-form-section,
+.contact-info-section {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.section-title {
+    color: #2b0a61;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: var(--accent-color);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #3D77B5, #2b0a61);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 2px 5px rgba(67, 97, 238, 0.3);
+    align-self: flex-start;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #356aa1, #1f0770);
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+}
+
+.settings-icon-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.settings-icon {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
+
+.contact-info-card {
+    background: rgba(72, 149, 239, 0.1);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.contact-info-text {
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.contact-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-method {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.contact-icon {
+    color: #2b0a61;
+    font-size: 1.2rem;
+    margin-top: 0.2rem;
+}
+
+.contact-method h3 {
+    color: var(--secondary-color);
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+}
+
+.contact-method p {
+    color: var(--text-color);
+    margin: 0;
+}
+
+.teachers-preview {
+    background: rgba(63, 55, 201, 0.1);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.teachers-preview h3 {
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.teachers-preview p {
+    color: var(--text-color);
+    margin: 0;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+.teacher-selection-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.teacher-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 8px;
+    background: rgba(72, 149, 239, 0.1);
+    cursor: pointer;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.teacher-option:hover {
+    background: rgba(72, 149, 239, 0.2);
+}
+
+.teacher-option.selected {
+    background: rgba(63, 55, 201, 0.2);
+    border-color: var(--secondary-color);
+}
+
+.teacher-icon {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+.error-messagee {
+    color: #dc3545;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 10px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10rem;
+}
+
+.success-messagee {
+    color: #28a745;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+
+.teacher-selection-wrapper {
+    margin-top: 1.5rem;
+    background: rgba(72, 149, 239, 0.1);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.teacher-selection-info {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.teacher-selection-info p {
+    margin-bottom: 0.5rem;
+}
+
+.small-note {
+    font-size: 0.85rem;
+    color: #666;
+    font-style: italic;
+}
+
+.teacher-selection-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.teacher-option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 8px;
+    background: rgba(72, 149, 239, 0.1);
+    cursor: pointer;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.teacher-option:hover {
+    background: rgba(72, 149, 239, 0.2);
+}
+
+.teacher-option.selected {
+    background: rgba(63, 55, 201, 0.2);
+    border-color: var(--secondary-color);
+}
+
+.teacher-icon {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+@media (max-width: 900px) {
+    .contact-sections-wrapper {
+        flex-direction: column;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-page-container {
+        margin: 2rem;
+    }
+}

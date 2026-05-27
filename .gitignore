@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+
+.cache/
+**/.cache/
+
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+*.pdf
+
+.env
+backend/.env
